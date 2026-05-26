@@ -69,6 +69,4 @@ Minha missão é construir a ponte de software que conecta o mundo da programaç
 
 ### 📬 Contato
 
-*   💼 **Estúdio**: Navio de Pedra Studios
-*   ✉️ **E-mail**: [Adicione seu e-mail]
-*   🔗 **LinkedIn/Portfólio**: [Adicione seus links]
+*   📸 **Instagram**: [@maninho.steinberg](https://instagram.com/maninho.steinberg)
