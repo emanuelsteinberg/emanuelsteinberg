@@ -55,12 +55,15 @@ Minha missão é construir a ponte de software que conecta o mundo da programaç
 
 ---
 
-### 📊 Estatísticas (Incluindo Projetos Privados)
+### 📊 Estatísticas & Atividade
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=emanuelsteinberg&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emanuelsteinberg&layout=compact&langs_count=7&theme=dark" alt="Linguagens" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=emanuelsteinberg&theme=dark&hide_border=true" alt="GitHub Streak" />
 </p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=emanuelsteinberg&theme=react&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff&area=true&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
 
 ---
 
