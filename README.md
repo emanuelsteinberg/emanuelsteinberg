@@ -24,7 +24,7 @@ Minha missão é construir a ponte de software que conecta o mundo da programaç
 #### 🔊 Áudio & Sincronização
 *   Sincronização de relógio de precisão em tempo real (LTC / MTC / SMPTE).
 *   Monitoramento e diagnóstico de saúde de sinal de áudio analógico e digital.
-*   *Projeto de Destaque Público*: **[ManuuSync – LTC Timecode Monitor](https://github.com/eumaninhosteinberg/manuusync)** (Python/PySide6).
+*   *Projeto de Destaque Público*: **[ManuuSync – LTC Timecode Monitor](https://github.com/emanuelsteinberg/manuusync)** (Python/PySide6).
 
 #### 💡 Luz & LED
 *   Desenvolvimento de ferramentas de integração de locais e protocolos de iluminação (DMX512, Art-Net, sACN).
@@ -58,8 +58,8 @@ Minha missão é construir a ponte de software que conecta o mundo da programaç
 ### 📊 Estatísticas (Incluindo Projetos Privados)
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=eumaninhosteinberg&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eumaninhosteinberg&layout=compact&langs_count=7&theme=dark" alt="Linguagens" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=emanuelsteinberg&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emanuelsteinberg&layout=compact&langs_count=7&theme=dark" alt="Linguagens" />
 </p>
 
 ---
